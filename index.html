@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="王晨视觉设计作品集——品牌、包装、文创与叙事设计。" />
+    <title>王晨 — Visual Designer</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%23121a2b'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="preloader" aria-hidden="true">
+      <div class="preloader__name">WANG CHEN</div>
+      <div class="preloader__line"><span></span></div>
+      <div class="preloader__count">000</div>
+    </div>
+
+    <div class="cursor" aria-hidden="true">
+      <span class="cursor__dot"></span>
+      <span class="cursor__label">EXPLORE</span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="返回首页">
+        <span>王晨</span>
+        <small>VISUAL DESIGNER</small>
+      </a>
+      <button class="about-trigger" type="button">ABOUT <span>↗</span></button>
+    </header>
+
+    <main>
+      <section class="world" aria-label="精选项目空间">
+        <div class="world__grain"></div>
+        <div class="world__glow world__glow--one"></div>
+        <div class="world__glow world__glow--two"></div>
+
+        <div class="world__intro">
+          <div class="world__intro-heading">
+            <p class="eyebrow">SELECTED WORKS</p>
+            <span>2024—2026</span>
+          </div>
+          <div class="world-guide" data-project-guide aria-live="polite">
+            <p class="world-guide__index" data-guide-index>01 / 03</p>
+            <h1 data-guide-title>探路者</h1>
+            <p class="world-guide__meta" data-guide-meta>BRAND / PACKAGING · 2026</p>
+            <p class="world-guide__description" data-guide-description>探索的不只是山川，<br />更是人与人的相遇。</p>
+          </div>
+          <p class="world__note">移动光标探索作品<br />长按或拖拽进入</p>
+        </div>
+
+        <button class="artifact artifact--pathfinder" data-project="pathfinder" type="button" aria-label="打开探路者项目">
+          <span class="artifact__halo"></span>
+          <span class="artifact__visual bottle-stage" data-depth="1.2">
+            <img src="assets/pathfinder-plum.webp" alt="探路者梅子青果酒瓶" />
+            <img src="assets/pathfinder-peach.webp" alt="探路者小桃红果酒瓶" />
+            <img src="assets/pathfinder-pear.webp?v=20260825" alt="探路者梨谱果酒瓶" />
+            <img src="assets/pathfinder-pomelo.webp" alt="探路者柚点野果酒瓶" />
+          </span>
+          <span class="artifact__meta">
+            <b>01</b><span>探路者</span><small>BRAND / PACKAGING · 2026</small>
+          </span>
+          <span class="hold-meter"><i></i></span>
+        </button>
+
+        <button class="artifact artifact--peng" data-project="peng" type="button" aria-label="打开鹏蹲蹲项目">
+          <span class="artifact__halo"></span>
+          <span class="artifact__visual peng-stage" data-depth="0.75">
+            <img src="assets/peng-folding.webp" alt="鹏蹲蹲折纸动作插画" />
+            <img src="assets/peng-flute.webp" alt="鹏蹲蹲吹笛动作插画" />
+          </span>
+          <span class="artifact__meta">
+            <b>02</b><span>鹏蹲蹲</span><small>CULTURAL IP / PRODUCT · 2024</small>
+          </span>
+          <span class="hold-meter"><i></i></span>
+        </button>
+
+        <button class="artifact artifact--book" data-project="book" type="button" aria-label="打开砖瓦下的历史项目">
+          <span class="artifact__halo"></span>
+          <span class="artifact__visual book-stage" data-depth="0.45">
+            <img class="book-cutout" src="assets/book-home-cutout.png" alt="《砖瓦下的历史》实体书" draggable="false">
+          </span>
+          <span class="artifact__meta">
+            <b>03</b><span>砖瓦下的历史</span><small>EDITORIAL / NARRATIVE · 2026</small>
+          </span>
+          <span class="hold-meter"><i></i></span>
+        </button>
+
+        <div class="world__footer"><span>BEIJING · CHINA</span><span>SCROLL IS NOT THE ONLY WAY</span></div>
+      </section>
+
+      <section class="project" id="project-pathfinder" data-project-panel="pathfinder" aria-hidden="true">
+        <button class="project__close" type="button" aria-label="关闭项目"><span>×</span> CLOSE</button>
+        <div class="project__scroll">
+          <header class="project-hero project-hero--pathfinder">
+            <img class="project-hero__contour" src="assets/contour-black.svg" alt="" />
+            <div class="project-hero__copy">
+              <p class="eyebrow">01 · BRAND / PACKAGING · 2026</p>
+              <h2>探路者</h2>
+              <p>探索的不只是山川，<br />更是人与人的相遇。</p>
+            </div>
+            <div class="project-hero__bottles">
+              <img src="assets/pathfinder-plum.webp" alt="梅子青" />
+              <img src="assets/pathfinder-peach.webp" alt="小桃红" />
+              <img src="assets/pathfinder-pear.webp?v=20260825" alt="梨谱" />
+              <img src="assets/pathfinder-pomelo.webp" alt="柚点野" />
+            </div>
+            <div class="project-hero__hint">SCROLL TO UNFOLD ↓</div>
+          </header>
+
+          <div class="project-intro">
+            <div><p class="eyebrow">CONCEPT</p><h3>让一瓶酒，成为一次出发。</h3></div>
+            <p>在快节奏的城市生活中，年轻人越来越渴望走出日常，在自然与社交中寻找情绪释放与精神共鸣。《探路者》以古井贡酒年轻化果酒为设定，围绕“轻松悦己、社交分享”展开品牌与包装概念。</p>
+            <dl><div><dt>ROLE</dt><dd>独立完成</dd></div><div><dt>TOOLS</dt><dd>Photoshop</dd></div><div><dt>TYPE</dt><dd>个人概念提案</dd></div></dl>
+          </div>
+
+          <figure class="wide-image"><img src="assets/pathfinder-scene.jpg" alt="探路者四款果酒场景效果图" /><figcaption>四种风味，四段探索旅程。</figcaption></figure>
+
+          <div class="flavor-switcher">
+            <div class="flavor-switcher__copy">
+              <p class="eyebrow">THE FOUR ROUTES</p>
+              <h3 data-flavor-title>小桃红</h3>
+              <p data-flavor-slogan>逃离城市</p>
+              <div class="flavor-switcher__buttons" role="tablist">
+                <button class="is-active" data-flavor="peach" type="button">01</button>
+                <button data-flavor="pomelo" type="button">02</button>
+                <button data-flavor="plum" type="button">03</button>
+                <button data-flavor="pear" type="button">04</button>
+              </div>
+            </div>
+            <div class="flavor-switcher__stage">
+              <img data-flavor-bottle src="assets/pathfinder-peach.webp" alt="小桃红酒瓶" />
+              <img data-flavor-contour src="assets/contour-peach.svg" alt="小桃红等高线图形" />
+            </div>
+          </div>
+
+          <div class="detail-grid">
+            <figure><img src="assets/pathfinder-glass-detail.jpg" alt="瓶身玻璃等高线细节" /><figcaption>将地形语言压入透明瓶身</figcaption></figure>
+            <figure><img src="assets/pathfinder-cap-detail.jpg" alt="木质瓶盖细节" /><figcaption>山峰轮廓木纹旋盖</figcaption></figure>
+          </div>
+
+          <div class="project-end"><span>CONCEPT PROPOSAL FOR GUJING GONGJIU</span><button data-next="peng" type="button">NEXT · 鹏蹲蹲 →</button></div>
+        </div>
+      </section>
+
+      <section class="project" id="project-peng" data-project-panel="peng" aria-hidden="true">
+        <button class="project__close" type="button" aria-label="关闭项目"><span>×</span> CLOSE</button>
+        <div class="project__scroll">
+          <header class="project-hero project-hero--peng">
+            <div class="project-hero__copy">
+              <p class="eyebrow">02 · CULTURAL IP / PRODUCT · 2024</p>
+              <h2>鹏蹲蹲</h2>
+              <p>忽如一夜春风来，<br />千树万树梨花开。</p>
+            </div>
+            <div class="peng-orbit">
+              <img src="assets/peng-folding.webp" alt="鹏蹲蹲羽戏" />
+              <img src="assets/peng-resting.webp" alt="鹏蹲蹲小憩" />
+              <img src="assets/peng-sweeping.webp" alt="鹏蹲蹲扫尘" />
+              <img src="assets/peng-flute.webp" alt="鹏蹲蹲横笛" />
+            </div>
+            <div class="project-hero__hint">FROM CHARACTER TO OBJECT ↓</div>
+          </header>
+
+          <div class="project-intro project-intro--dark">
+            <div><p class="eyebrow">CULTURE INTO CHARACTER</p><h3>把智化寺的大鹏金翅鸟，变成可以带走的文化记忆。</h3></div>
+            <p>以北京智化寺文物“大鹏金翅鸟”为文化原型建立角色形象，并延展出一组具有生活感的动作。设计最终转化为珐琅冰箱贴，实现从文物观察、IP塑造到实体商品的完整落地。</p>
+            <dl><div><dt>PERIOD</dt><dd>2024.04—07</dd></div><div><dt>ROLE</dt><dd>独立完成</dd></div><div><dt>OUTCOME</dt><dd>4款量产</dd></div></dl>
+          </div>
+
+          <section class="character-atlas" id="peng-character-overview" aria-labelledby="peng-character-title">
+            <div class="character-atlas__heading">
+              <p class="eyebrow">SIX MODES OF CHARACTER</p>
+              <h3 id="peng-character-title">六种动作，六重性格。</h3>
+              <p>玩 · 闲 · 日常 · 击 · 和 · 吹</p>
+            </div>
+            <div class="character-lineup" role="list" aria-label="六个鹏蹲蹲角色入口">
+              <button class="character-hotspot" data-character="feather-play" type="button" role="listitem" aria-label="查看01羽戏角色设计">
+                <span class="character-hotspot__image"><img src="assets/peng-folding.webp" alt="羽戏角色" /></span>
+                <span class="character-hotspot__label"><b>01</b><span>羽戏</span><small>FEATHER PLAY</small></span>
+              </button>
+              <button class="character-hotspot" data-character="rest" type="button" role="listitem" aria-label="查看02小憩角色设计">
+                <span class="character-hotspot__image"><img src="assets/peng-resting.webp" alt="小憩角色" /></span>
+                <span class="character-hotspot__label"><b>02</b><span>小憩</span><small>A MOMENT OF EASE</small></span>
+              </button>
+              <button class="character-hotspot" data-character="sweeping" type="button" role="listitem" aria-label="查看03扫尘角色设计">
+                <span class="character-hotspot__image"><img src="assets/peng-sweeping.webp" alt="扫尘角色" /></span>
+                <span class="character-hotspot__label"><b>03</b><span>扫尘</span><small>SWEEPING THE DUST</small></span>
+              </button>
+              <button class="character-hotspot" data-character="cymbals" type="button" role="listitem" aria-label="查看04铙钹角色设计">
+                <span class="character-hotspot__image"><img src="assets/peng-instrument.webp" alt="铙钹角色" /></span>
+                <span class="character-hotspot__label"><b>04</b><span>铙钹</span><small>CYMBALS</small></span>
+              </button>
+              <button class="character-hotspot" data-character="yunluo" type="button" role="listitem" aria-label="查看05云锣角色设计">
+                <span class="character-hotspot__image"><img src="assets/peng-board.webp" alt="云锣角色" /></span>
+                <span class="character-hotspot__label"><b>05</b><span>云锣</span><small>YUNLUO</small></span>
+              </button>
+              <button class="character-hotspot" data-character="dizi" type="button" role="listitem" aria-label="查看06横笛角色设计">
+                <span class="character-hotspot__image"><img src="assets/peng-flute.webp" alt="横笛角色" /></span>
+                <span class="character-hotspot__label"><b>06</b><span>横笛</span><small>DIZI</small></span>
+              </button>
+            </div>
+            <p class="character-atlas__hint">SELECT A CHARACTER ↗</p>
+          </section>
+
+          <figure class="poster-reveal"><img src="assets/peng-poster.webp" alt="智化寺鹏蹲蹲主视觉海报" /><figcaption>THE ZHIHUA TEMPLE · PENG DUNDUN</figcaption></figure>
+
+          <section class="outcome">
+            <div class="outcome__copy"><p class="eyebrow">REAL-WORLD OUTCOME</p><h3>已量产，<br />并在智化寺线下销售。</h3><p>羽戏、小憩、横笛、扫尘四款动作被转化为金属珐琅冰箱贴。</p></div>
+            <div class="outcome__photos">
+              <img src="assets/peng-retail-card.jpg" alt="鹏蹲蹲冰箱贴实体商品" />
+              <img src="assets/peng-retail-basket.jpg" alt="智化寺线下销售场景" />
+              <img src="assets/peng-retail-set.jpg" alt="四款鹏蹲蹲冰箱贴展示" />
+            </div>
+          </section>
+
+          <div class="project-end project-end--dark"><span>INTERNSHIP PROJECT · PHOTOSHOP</span><button data-next="book" type="button">NEXT · 砖瓦下的历史 →</button></div>
+        </div>
+
+        <article class="character-detail" data-character-detail aria-hidden="true" aria-live="polite">
+          <button class="character-detail__back" data-character-back type="button">← BACK TO CHARACTERS</button>
+          <div class="character-detail__scroll">
+            <div class="character-detail__visual">
+              <span class="character-detail__figure-number" data-character-figure-number>01</span>
+              <img data-character-image src="assets/peng-folding.webp" alt="羽戏角色设计" />
+            </div>
+            <div class="character-detail__copy">
+              <p class="character-detail__index"><span data-character-index>01</span> / 06</p>
+              <p class="character-detail__collab" data-character-collab hidden>京音乐联动 / JING MUSIC</p>
+              <h3 data-character-name-zh>羽戏</h3>
+              <p class="character-detail__name-en" data-character-name-en>FEATHER PLAY</p>
+              <blockquote data-character-tagline>摘羽为球，以翼为戏。</blockquote>
+              <div class="character-detail__description" data-character-description></div>
+              <div class="character-detail__logic">
+                <span>姿态 · 器物 · 动作 · 声音 · 生活方式</span>
+                <p>传统神鸟的力量与飞翔意象，被重新放入人与生活、器物和声音之间。</p>
+              </div>
+            </div>
+          </div>
+          <nav class="character-detail__nav" aria-label="角色详情翻页">
+            <button data-character-prev type="button"><small>PREVIOUS CHARACTER</small><span>← <b data-character-prev-name>横笛</b></span></button>
+            <button data-character-next type="button"><small>NEXT CHARACTER</small><span><b data-character-next-name>小憩</b> →</span></button>
+          </nav>
+        </article>
+      </section>
+
+      <section class="project" id="project-book" data-project-panel="book" aria-hidden="true">
+        <button class="project__close" type="button" aria-label="关闭项目"><span>×</span> CLOSE</button>
+        <div class="project__scroll">
+          <header class="project-hero project-hero--book" data-book-hero>
+            <div class="book-hero__sticky">
+              <div class="project-hero__copy">
+                <p class="eyebrow">03 · EDITORIAL / NARRATIVE · 2026</p>
+                <h2>砖瓦下的历史</h2>
+                <p>一片瓦的诞生、见证、<br />破损与修复。</p>
+              </div>
+
+              <div class="book-object" data-book-object aria-label="手工制作的瓦片封面实体书">
+                <div class="book-object__closed">
+                  <img src="assets/book-gold-cover-cutout-v2.png" alt="水泥塑形并喷涂的完整金色瓦片封面" />
+                  <span class="book-object__shine" aria-hidden="true"></span>
+                </div>
+                <div class="book-object__open">
+                  <img src="assets/book-home-cutout.png" alt="打开后的砖瓦下的历史实体书" />
+                </div>
+              </div>
+
+              <div class="book-materials" aria-label="实体书材料说明">
+                <span class="book-material book-material--tile"><b>01</b> 喷漆水泥瓦片<small>CAST CEMENT TILE</small></span>
+                <span class="book-material book-material--wood"><b>02</b> 硬木封板<small>HARDWOOD BOARD</small></span>
+                <span class="book-material book-material--metal"><b>03</b> 侧边金属瓦饰<small>METAL TILE ORNAMENT</small></span>
+                <span class="book-material book-material--bound"><b>04</b> 手工装订<small>HAND-BOUND</small></span>
+              </div>
+
+              <div class="book-open-state" aria-hidden="true"><span>OBJECT</span><i></i><span>NARRATIVE</span></div>
+              <div class="project-hero__hint">SCROLL TO OPEN ↓</div>
+            </div>
+          </header>
+
+          <div class="project-intro project-intro--book">
+            <div><p class="eyebrow">FIRST-PERSON HISTORY</p><h3>如果一片砖瓦可以开口，它会如何讲述时间？</h3></div>
+            <p>作品以瓦片为第一人称，将宫殿营造、王朝更迭、战争破坏、修缮保护与当代观看串联成连续叙事。数字插画最终被制作成一本具有瓦片触感与建筑结构暗示的实体书。</p>
+            <dl><div><dt>ROLE</dt><dd>独立完成</dd></div><div><dt>TOOLS</dt><dd>Procreate / PS</dd></div><div><dt>MAKING</dt><dd>手工制作装订</dd></div></dl>
+          </div>
+
+          <div class="timeline" aria-label="砖瓦下的历史叙事时间线">
+            <article><span>01</span><img src="assets/book-page-kiln.jpg" alt="砖瓦诞生于窑火之中" /><p>我诞生于窑火之中</p></article>
+            <article><span>02</span><img src="assets/book-page-palace.jpg" alt="砖瓦被置于紫禁城屋顶" /><p>置于紫禁之上</p></article>
+            <article><span>03</span><img src="assets/book-page-dynasty.jpg" alt="见证王朝兴衰" /><p>见证了王朝的兴衰</p></article>
+            <article><span>04</span><img src="assets/book-page-transition.jpg" alt="亲历时代更迭" /><p>也亲历了更迭的阵痛</p></article>
+            <article><span>05</span><img src="assets/book-page-revolution.jpg" alt="革命浪潮" /><p>革命的浪潮席卷着我</p></article>
+            <article><span>06</span><img src="assets/book-page-crisis.jpg" alt="灭亡危机" /><p>灭亡的危机包围着我</p></article>
+            <article><span>07</span><img src="assets/book-page-repair.jpg" alt="修复砖瓦" /><p>红色的温度修复着我</p></article>
+            <article><span>08</span><img src="assets/book-page-now.jpg" alt="当代参观者" /><p>现在的我，目睹着来来往往</p></article>
+            <article><span>09</span><img src="assets/book-page-future.jpg" alt="未来百年" /><p>将在下个百年继续见证着</p></article>
+          </div>
+
+          <section class="making">
+            <div class="making__copy"><p class="eyebrow">MADE BY HAND</p><h3>书的结构，<br />也是叙事的一部分。</h3><p>水泥塑形并喷涂的金色瓦片封面、硬木封板与侧边金属瓦片构件，共同建立接近建筑构件的重量和触感。</p></div>
+            <div class="making__photos">
+              <img src="assets/book-gold-cover.jpg" alt="手工制作的金色瓦片封面" />
+              <img src="assets/book-photo-standing.jpg" alt="实体书站立与特殊装订" />
+              <img src="assets/book-photo-spread.jpg" alt="实体书摊开内页" />
+            </div>
+          </section>
+
+          <div class="project-end project-end--book"><span>PERSONAL PROJECT · 2026.01</span><button data-next="pathfinder" type="button">BACK TO 01 · 探路者 →</button></div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="about" aria-hidden="true">
+      <button class="about__close" type="button" aria-label="关闭个人介绍">×</button>
+      <div class="about__number">WC<br />01</div>
+      <div class="about__content">
+        <p class="eyebrow">PROFILE / 2026</p>
+        <h2>王晨是一名关注品牌、包装与文化叙事的视觉设计师。</h2>
+        <p>我希望设计不仅停留在画面上，而是能够成为一个真实物件、一段体验，或人与文化发生联系的入口。</p>
+        <div class="about__facts"><span>中国人民大学艺术学院</span><span>视觉传达设计</span><span>Beijing · China</span></div>
+        <a href="mailto:hello@example.com">CONTACT ↗</a>
+        <small>邮箱将在正式发布前替换</small>
+      </div>
+    </aside>
+    <div class="scrim" aria-hidden="true"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
