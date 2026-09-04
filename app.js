@@ -392,9 +392,51 @@ function closeCharacterDetail(restoreFocus = true, updateRoute = true) {
 }
 
 document.querySelectorAll('[data-character]').forEach((button) => {
+  if (!button.hasAttribute('data-puppet-demo')) {
+    button.addEventListener('pointerenter', () => showCursor(`VIEW ${button.querySelector('b')?.textContent || ''}`));
+    button.addEventListener('pointerleave', hideCursor);
+    button.addEventListener('click', () => openCharacter(button.dataset.character, button));
+    return;
+  }
+
+  let tiltFrame = null;
+  const updateCharacterTilt = (event) => {
+    if (event.pointerType === 'touch') return;
+    if (tiltFrame) cancelAnimationFrame(tiltFrame);
+    tiltFrame = requestAnimationFrame(() => {
+      const rect = button.getBoundingClientRect();
+      const localX = (event.clientX - rect.left) / rect.width - .5;
+      const localY = (event.clientY - rect.top) / rect.height - .5;
+      button.style.setProperty('--tilt-x', `${(-localY * 7).toFixed(2)}deg`);
+      button.style.setProperty('--tilt-y', `${(localX * 9).toFixed(2)}deg`);
+    });
+  };
+  const resetCharacterTilt = () => {
+    if (tiltFrame) cancelAnimationFrame(tiltFrame);
+    button.style.setProperty('--tilt-x', '0deg');
+    button.style.setProperty('--tilt-y', '0deg');
+    button.classList.remove('is-performing');
+  };
   button.addEventListener('pointerenter', () => showCursor(`VIEW ${button.querySelector('b')?.textContent || ''}`));
-  button.addEventListener('pointerleave', hideCursor);
-  button.addEventListener('click', () => openCharacter(button.dataset.character, button));
+  button.addEventListener('pointermove', updateCharacterTilt);
+  button.addEventListener('pointerleave', () => {
+    hideCursor();
+    resetCharacterTilt();
+  });
+  button.addEventListener('pointerdown', () => {
+    button.classList.remove('is-performing');
+    requestAnimationFrame(() => button.classList.add('is-performing'));
+  });
+  button.addEventListener('blur', resetCharacterTilt);
+  button.addEventListener('click', () => {
+    button.classList.remove('is-performing');
+    void button.offsetWidth;
+    button.classList.add('is-performing');
+    window.setTimeout(() => {
+      button.classList.remove('is-performing');
+      openCharacter(button.dataset.character, button);
+    }, 720);
+  });
 });
 
 document.querySelector('[data-character-back]')?.addEventListener('click', () => {

@@ -6,7 +6,7 @@
     <meta name="description" content="王晨视觉设计作品集——品牌、包装、文创与叙事设计。" />
     <title>王晨 — Visual Designer</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%23121a2b'/%3E%3C/svg%3E" />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=20260904-10" />
   </head>
   <body>
     <div class="preloader" aria-hidden="true">
@@ -173,28 +173,48 @@
               <p>玩 · 闲 · 日常 · 击 · 和 · 吹</p>
             </div>
             <div class="character-lineup" role="list" aria-label="六个鹏蹲蹲角色入口">
-              <button class="character-hotspot" data-character="feather-play" type="button" role="listitem" aria-label="查看01羽戏角色设计">
-                <span class="character-hotspot__image"><img src="assets/peng-folding.webp" alt="羽戏角色" /></span>
+              <button class="character-hotspot" data-character="feather-play" data-motion="feather" data-puppet-demo type="button" role="listitem" aria-label="查看01羽戏角色设计；角色会眨眼和振翅">
+                <span class="character-hotspot__image character-hotspot__image--puppet">
+                  <span class="peng-puppet" aria-hidden="true">
+                    <span class="peng-puppet__balance">
+                      <img class="peng-puppet__layer peng-puppet__wing peng-puppet__wing--left" src="assets/peng-puppet/wing-left-layer.png?v=4" alt="" />
+                      <img class="peng-puppet__layer peng-puppet__wing peng-puppet__wing--right" src="assets/peng-puppet/wing-right-layer.png?v=4" alt="" />
+                      <img class="peng-puppet__layer peng-puppet__body" src="assets/peng-puppet/body-layer.png?v=4" alt="" />
+                      <img class="peng-puppet__layer peng-puppet__eyes" src="assets/peng-puppet/eyes-layer.png?v=4" alt="" />
+                    </span>
+                  </span>
+                  <span class="character-hotspot__fx" aria-hidden="true"><i></i><i></i><i></i></span>
+                </span>
                 <span class="character-hotspot__label"><b>01</b><span>羽戏</span><small>FEATHER PLAY</small></span>
               </button>
               <button class="character-hotspot" data-character="rest" type="button" role="listitem" aria-label="查看02小憩角色设计">
-                <span class="character-hotspot__image"><img src="assets/peng-resting.webp" alt="小憩角色" /></span>
+                <span class="character-hotspot__image">
+                  <img src="assets/peng-resting.webp" alt="小憩角色" />
+                </span>
                 <span class="character-hotspot__label"><b>02</b><span>小憩</span><small>A MOMENT OF EASE</small></span>
               </button>
               <button class="character-hotspot" data-character="sweeping" type="button" role="listitem" aria-label="查看03扫尘角色设计">
-                <span class="character-hotspot__image"><img src="assets/peng-sweeping.webp" alt="扫尘角色" /></span>
+                <span class="character-hotspot__image">
+                  <img src="assets/peng-sweeping.webp" alt="扫尘角色" />
+                </span>
                 <span class="character-hotspot__label"><b>03</b><span>扫尘</span><small>SWEEPING THE DUST</small></span>
               </button>
               <button class="character-hotspot" data-character="cymbals" type="button" role="listitem" aria-label="查看04铙钹角色设计">
-                <span class="character-hotspot__image"><img src="assets/peng-instrument.webp" alt="铙钹角色" /></span>
+                <span class="character-hotspot__image">
+                  <img src="assets/peng-instrument.webp" alt="铙钹角色" />
+                </span>
                 <span class="character-hotspot__label"><b>04</b><span>铙钹</span><small>CYMBALS</small></span>
               </button>
               <button class="character-hotspot" data-character="yunluo" type="button" role="listitem" aria-label="查看05云锣角色设计">
-                <span class="character-hotspot__image"><img src="assets/peng-board.webp" alt="云锣角色" /></span>
+                <span class="character-hotspot__image">
+                  <img src="assets/peng-board.webp" alt="云锣角色" />
+                </span>
                 <span class="character-hotspot__label"><b>05</b><span>云锣</span><small>YUNLUO</small></span>
               </button>
               <button class="character-hotspot" data-character="dizi" type="button" role="listitem" aria-label="查看06横笛角色设计">
-                <span class="character-hotspot__image"><img src="assets/peng-flute.webp" alt="横笛角色" /></span>
+                <span class="character-hotspot__image">
+                  <img src="assets/peng-flute.webp" alt="横笛角色" />
+                </span>
                 <span class="character-hotspot__label"><b>06</b><span>横笛</span><small>DIZI</small></span>
               </button>
             </div>
@@ -321,6 +341,6 @@
     </aside>
     <div class="scrim" aria-hidden="true"></div>
 
-    <script src="app.js"></script>
+    <script src="app.js?v=20260904-2"></script>
   </body>
 </html>
